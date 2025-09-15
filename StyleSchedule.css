@@ -1,0 +1,52 @@
+tr {
+    height: 25px;
+    background-color: gray;
+}
+
+td {
+    width: 200px;
+}
+
+.gap {
+    background-color: black;
+}
+
+.fromOtherFacility {
+    background: aqua;
+}
+
+.past {
+    background-color: darkgrey;
+}
+
+.currentHighlight {
+    background-color: green;
+}
+
+.currentHighlightpast {
+    background-color: lightgreen;
+}
+
+.otherHighlight {
+    background-color: blue;
+}
+
+.otherHighlightpast {
+    background-color: lightblue;
+}
+
+.selected {
+    background-color: red;
+}
+
+.currentHighlight .button-container {
+    display: none;
+}
+
+.currentHighlight:hover .button-container {
+    display: block;
+}
+
+.button-container button {
+    margin: 0 5px;
+}

@@ -1,0 +1,20 @@
+#border {
+    border: black 1px solid;
+    text-align: center;
+}
+
+#left {
+    display: block;
+    float: left;
+}
+
+iframe {
+    display: flex;
+    transform: translateX(+10%);
+    width: 70%;
+    height: 95vh;
+}
+
+button {
+    padding: 10px;
+}
